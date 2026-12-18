@@ -1,4 +1,4 @@
-/** Datos generales del sitio. Cambie aquí teléfonos, correos o rutas de imágenes. */
+/** Datos generales del sitio. Cambie aquí teléfonos, correos o rutas de imágenes. */ 
 
 const IMG = `${import.meta.env.BASE_URL}assets/img/`;
 export const img = (file: string): string => `${IMG}${file}`;
